@@ -13,7 +13,7 @@ Install the latest version for your CRM version from the [Releases page](https:/
     * 1. Select the **WebResource** named *bttc_/Signature.html*
     * 2. Choose a **Name**, you can set what you want
     * 3. Same for the **Label**, type what you want
-    * 4. In the **Custom Parameter** text area set, at least, the filename and subject parameter. For example\: `{ "filename":  "Signature.png", "subject": "Signature"}`
+    * 4. In the **Custom Parameter** text area set at least the `filename` parameter. For example\: `{"filename":  "Signature.png"}`
     * 5. Check the **Pass record object-type code and unique identifier as parameters** checkbox.
 
 Check the [[Configuration page|Configuration]] for more info.
