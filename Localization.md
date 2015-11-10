@@ -17,7 +17,7 @@ If no matching language is found then the English localization will be used by d
 #Custom localization
 To add your own language follow these steps\:
 
-* Create a new JavaScript file named `bttc_/scripts/signature.[Language code].js`.
+* Create a new JavaScript file named `bttc_/scripts/lang/signature.[Language code].js`. For example, for english language : `bttc_/scripts/lang/signature.en.js`.
 * Paste the following code snippet\:
 ```javascript
 (function ($) {
@@ -43,7 +43,7 @@ To add your own language follow these steps\:
 ```
 * Replace the `en` property name by your language code (check this [link](http://www.science.co.il/Language/Locale-codes.asp) if you don't know it).
 * Replace each message by a message translated in your language.
-* Upload your file, make sure that the complete filename (including the prefix) is `bttc_/scripts/signature.[Language code].js`. You can use Web Resources Manager tool from the [XrmToolBox](http://www.xrmtoolbox.com/) to do this easily.
+* Upload your file, make sure that the complete filename (including the prefix) is `bttc_/scripts/lang/signature.[Language code].js`. You can use Web Resources Manager tool from the [XrmToolBox](http://www.xrmtoolbox.com/) to do this easily.
 
 Once your custom localization uploded, the users with this language will have a translated signature component!
 
